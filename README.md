@@ -19,11 +19,12 @@ A **fast and minimal** web app that lets you upload data in **JSON or TEXT Forma
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/sentiment-labeler.git
+git clone https://github.com/Abdul-Ali-A/sentiment-data-labeler
 cd sentiment-labeler
 
 # 2. Install dependencies
 pip install -r requirements.txt
 
 # 3. Run the app
+
 uvicorn main:app --reload
